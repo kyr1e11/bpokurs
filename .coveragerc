@@ -1,0 +1,25 @@
+[run]
+omit =
+    tests/conftest.py
+    obfuscate.py
+    coverage_routes.py
+    class_routes.py
+    classroom_routes.py
+    course_routes.py
+    student_routes.py
+    teacher_routes.py
+    security_tests.py
+    tests/*
+    */venv/*
+    */__pycache__/*
+    */site-packages/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
